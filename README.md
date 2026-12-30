@@ -2,7 +2,7 @@
 
 Reproducibility materials for **Exact DP-to-Pufferfish Conversion on Binary Cycles** by Zaobo He, Yulin Cao and Zhipeng Cai.
 
-**[Download ExactCycles_TDSC_R48_Artifact.zip](https://github.com/zhe4gsu13-jpg/ExactCycles/releases/download/r48/ExactCycles_TDSC_R48_Artifact.zip)** (61.8 MiB) · [R48 release](https://github.com/zhe4gsu13-jpg/ExactCycles/releases/tag/r48)
+**[Download ExactCycles_TDSC_R49_Artifact.zip](https://github.com/zhe4gsu13-jpg/ExactCycles/releases/download/r49/ExactCycles_TDSC_R49_Artifact.zip)** (61.8 MiB) · [R49 release](https://github.com/zhe4gsu13-jpg/ExactCycles/releases/tag/r49)
 
 The release asset contains the data splits, fitted priors, verification code, experimental records and certificate generators for the paper and its technical appendix. GitHub’s automatic source archives contain only the repository files.
 
@@ -11,7 +11,7 @@ The release asset contains the data splits, fitted priors, verification code, ex
 The ZIP contains 64,803,203 bytes. Its SHA-256 digest is
 
 ```text
-864c27deb13fd5a331dea6d18e3dc945706276ceefcb9b4e85cf48ea408afc0c
+28e152fbd03b3dc58bf20651736c3ea0ee457b72e59186d0a252d66a151ee0f0
 ```
 
 ## Run the offline checks
